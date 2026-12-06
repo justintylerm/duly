@@ -1,50 +1,84 @@
+<h3 align="center">
+  <img src="assets/duly-icon.png" width="64" height="64" align="middle" alt="">
+  &nbsp;Duly - macOS Offline Voice Dictation
+</h3>
+
+<table>
+<tr>
+<td width="56%" valign="middle">
+
+**Write emails, messages, and notes with your voice.** Press your shortcut to record. Press it again and Duly pastes your words at the cursor.
+
+- Your audio stays **on your Mac**, and dictation works offline.
+- Choose from up to **26 different languages**.
+- Set a **global shortcut** and keep Duly in your menu bar without a Dock icon.
+
+</td>
+<td width="44%" align="center" valign="middle">
+
+<a href="https://github.com/justintylerm/duly/releases/download/v1.7.1/Duly-1.7.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+
+**Duly 1.7.1** · 11.0 MB installer<br>
+NVIDIA Parakeet · ~487–501 MB<br>
+Apple silicon (M1 or later) · macOS 13+
+
+[Release notes and installation help](https://github.com/justintylerm/duly/releases/latest)
+
+</td>
+</tr>
+</table>
+
 <p align="center">
-  <img src="assets/duly-icon.png" width="92" height="92" alt="">
+  <br>
+  <img src="assets/duly.gif" width="100%" alt="Duly’s waveform appears at the bottom of the screen as you speak. The dictated sentence appears in a note.">
 </p>
-<h1 align="center">Duly</h1>
-<p align="center">Offline dictation in 26 languages for your Mac. Press a shortcut, speak, and paste your words where you’re typing.</p>
-<p align="center"><strong><a href="https://github.com/justintylerm/duly/releases/latest">Download Duly for Mac</a></strong><br>
-Apple silicon (M1 or later) · macOS 13 or later</p>
-
-## Your first dictation
-
-1. Open the downloaded **DMG**, drag **Duly** into **Applications**, eject the disk image, and open Duly from Applications.
-2. Choose your dictation language and click **Download model**. The button shows the size before you download. If you choose **Not now**, open **Settings → Dictation language → Set Up** whenever you’re ready.
-3. Allow **Microphone** to capture your voice and **Accessibility** to use the global shortcut and paste text.
-4. Click where you want to type. Press **backtick** (&#96;) to record, then press it again to paste the transcript. Press **Esc** during recording to discard the take.
-
-**First open.** This friends build is unnotarized, so macOS may ask for an extra confirmation. If you trust the download, follow Apple’s instructions for opening it. [Apple’s first-open guide](https://support.apple.com/en-us/102445)
 
 ## What you can do
 
 | Feature | How it works |
 | --- | --- |
-| Dictate offline | After the one-time model download, your Mac can transcribe even while disconnected from the internet. The finished transcript also stays on your clipboard. |
-| Change languages | Open **Settings → Dictation language → Change**. Languages that share an installed model can switch immediately. |
-| Pick your shortcut | Click **Recording shortcut** in Settings and press a key or combination. |
-| Place the waveform | Click **Waveform position** to see nine guides on your display. Drag the waveform to a guide to save its position. Duly remembers a spot for each display. |
-| Pause media while you speak | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files, then resume playback when you finish. macOS may ask for Automation permission for each player. |
-| Use Bluetooth headphones | Right-click the menu bar icon and enable **Use Mac Mic with Bluetooth Headphones** to record through the built-in mic while keeping headphone playback in stereo. |
-| Keep Duly handy | Close Settings and Duly stays in the menu bar. Click the three bars to reopen Settings, or turn on **Start at Login**. |
+| **Dictate and paste** | Press <kbd>&#96;</kbd> (backtick) to record. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. |
+| **Switch languages** | Open **Settings → Dictation language → Change**. If the new language uses a model you already have, you can switch immediately. |
+| **Set a global shortcut** | Click **Recording shortcut** in Settings. Press a key combination, tap a modifier key once, or tap it twice. The shortcut works while you’re typing in another app. |
+| **Move the waveform** | Drag it during recording, or click **Waveform position** in Settings to see all nine spots. Duly remembers your choice for each display. |
+| **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
+| **Dictate with headphones** | Right-click Duly in the menu bar and turn on **Use Mac Mic with Bluetooth Headphones**. Your Mac’s mic picks up your voice while your headphones stay in stereo. |
+| **Start at login** | Turn on **Start at Login** in Settings. Close Settings and Duly stays in the menu bar, ready for your shortcut. |
 
-<p align="center"><img src="assets/settings.png" width="376" alt="Duly Settings with recording shortcut, waveform position, permissions, dictation language and Start at Login"></p>
+<p align="left">
+  <img src="assets/settings.png" width="376" alt="Duly Settings with the backtick recording shortcut and the waveform set to Bottom Center."><br>
+  <em>Open Settings from Duly’s menu bar icon to change your shortcut, waveform position, or dictation language.</em>
+</p>
 
-## Updates
+## About the models
 
-Right-click the three bars in the menu bar and choose **Check for Updates…**. Enable **Automatically Check for Updates** if you want Duly to check in the background. Update checks connect to GitHub. Duly verifies the signed feed and update before installation and waits for active dictation to finish before restarting.
+Duly uses NVIDIA’s Parakeet speech models. Choose your language on first open. Duly shows the download size, verifies the model, and keeps it on your Mac for future app updates. Once it’s ready, you can dictate offline. [Learn more about Parakeet ↗](https://build.nvidia.com/nvidia/parakeet-tdt-0_6b/modelcard)
 
-**Already on 1.5.0?** Use the in-app updater. Install 1.5.1 and let it reopen to save your existing model. Choose **Check for Updates…** again for the current version. Replacing 1.5.0 yourself before this step can mean downloading the model again.
+| Language choice | One-time download |
+| --- | ---: |
+| English | 501 MB |
+| Japanese | 489 MB |
+| Multiple languages · 25 European languages, including English | 487 MB |
 
-If you have an older ZIP installation, quit Duly and replace it once with the app from the DMG. macOS may ask you to approve Microphone or Accessibility again after an update.
+<details>
+<summary><strong>Install Duly and make your first recording</strong></summary>
 
-Duly uses NVIDIA’s Parakeet speech models. English downloads 501 MB, Japanese downloads 489 MB, and **Multiple languages** downloads a 487 MB model that recognizes 25 European languages, including English. Duly verifies each download and keeps it on your Mac across app updates. [Learn more about Parakeet](https://build.nvidia.com/nvidia/parakeet-tdt-0_6b/modelcard)
+1. Open the downloaded disk image, drag **Duly** to **Applications**, eject the disk image, then open Duly from Applications.
+2. Choose your language and click **Download model**. If you choose **Not now**, you can return to **Settings → Dictation language → Set Up**.
+3. Allow **Microphone** to record and **Accessibility** to use the global shortcut and paste text.
+4. Click in a text field and press <kbd>&#96;</kbd> to start. Press it again to paste.
 
-You can report a security issue privately through GitHub. [Report a vulnerability](https://github.com/justintylerm/duly/security/advisories/new)
+This friends build is unnotarized, so macOS may ask for confirmation on first open. [Apple’s first-open guide ↗](https://support.apple.com/en-us/102445)
 
-## Download
+</details>
 
-<p><a href="https://github.com/justintylerm/duly/releases/download/v1.7.1/Duly-1.7.1.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.7.1 for Mac"></a></p>
+<details>
+<summary><strong>Update an existing installation</strong></summary>
 
-**Duly 1.7.1** · 11.0 MB installer · one-time model download of 487–501 MB · Apple silicon · macOS 13 or later
+Right-click the three bars in the menu bar and choose **Check for Updates…**. You can also enable **Automatically Check for Updates**. Duly checks GitHub for signed updates and waits for active dictation to finish before restarting.
 
-[Latest release and installation notes](https://github.com/justintylerm/duly/releases/latest)
+If you’re on **1.5.0**, install **1.5.1** first and let it reopen to save your English model. Then check again for the latest version. If you installed from an older ZIP, quit Duly and install the DMG once to get the in-app updater. macOS may ask you to approve permissions again.
+
+</details>
+
+[Report a security issue privately](https://github.com/justintylerm/duly/security/advisories/new)
