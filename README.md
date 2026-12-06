@@ -42,8 +42,7 @@ Apple silicon (M1 or later) · macOS 13+
 | **Set a global shortcut** | Click **Recording shortcut** in Settings. Press a key combination, tap a modifier key once, or tap it twice. The shortcut works while you’re typing in another app. |
 | **Move the waveform** | Drag it during recording, or click **Waveform position** in Settings to see all nine spots. Duly remembers your choice for each display. |
 | **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
-| **Dictate with headphones** | Right-click Duly in the menu bar and turn on **Use Mac Mic with Bluetooth Headphones**. Your Mac’s mic picks up your voice while your headphones stay in stereo. |
-| **Start at login** | Turn on **Start at Login** in Settings. Close Settings and Duly stays in the menu bar, ready for your shortcut. |
+| **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
 
 <p align="left">
   <img src="assets/settings.png" width="376" alt="Duly Settings with the backtick recording shortcut and the waveform set to Bottom Center."><br>
