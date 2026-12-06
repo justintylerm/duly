@@ -9,7 +9,7 @@ Apple silicon (M1 or later) · macOS 13 or later</p>
 ## Your first dictation
 
 1. Open the downloaded **DMG**, drag **Duly** into **Applications**, eject the disk image, and open Duly from Applications.
-2. In Duly’s settings, click **Download** next to **Speech model** if prompted. The English model downloads once (501 MB) and stays on your Mac for future app updates.
+2. On first open, Duly offers to download the English speech model (501 MB). Choose **Download** to get it. If you choose **Not Now**, you can download it later from **Settings → Speech model**. Duly reuses the model for future updates.
 3. Allow **Microphone** to capture your voice and **Accessibility** to use the global shortcut and paste text.
 4. Click where you want to type. Press **backtick** (&#96;) to record, then press it again to paste the transcript. Press **Esc** during recording to discard the take.
 
@@ -32,7 +32,7 @@ Apple silicon (M1 or later) · macOS 13 or later</p>
 
 Right-click the three bars in the menu bar and choose **Check for Updates…**. Enable **Automatically Check for Updates** if you want Duly to check in the background. Update checks connect to GitHub. Duly verifies the signed feed and update before installation and waits for active dictation to finish before restarting.
 
-**Already on 1.5.0?** Use the in-app updater. Install 1.5.1 and let it reopen to save your existing model. Choose **Check for Updates…** again for 1.6.0. Replacing 1.5.0 yourself before this step can mean downloading the model again.
+**Already on 1.5.0?** Use the in-app updater. Install 1.5.1 and let it reopen to save your existing model. Choose **Check for Updates…** again for the current version. Replacing 1.5.0 yourself before this step can mean downloading the model again.
 
 If you have an older ZIP installation, quit Duly and replace it once with the app from the DMG. macOS may ask you to approve Microphone or Accessibility again after an update.
 
@@ -42,8 +42,8 @@ You can report a security issue privately through GitHub. [Report a vulnerabilit
 
 ## Download
 
-<p><a href="https://github.com/justintylerm/duly/releases/download/v1.6.0/Duly-1.6.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.6.0 for Mac"></a></p>
+<p><a href="https://github.com/justintylerm/duly/releases/download/v1.6.1/Duly-1.6.1.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.6.1 for Mac"></a></p>
 
-**Duly 1.6.0** · 11.1 MB installer · 501 MB one-time model download · Apple silicon · macOS 13 or later
+**Duly 1.6.1** · 11.1 MB installer · 501 MB one-time model download · Apple silicon · macOS 13 or later
 
 [Latest release and installation notes](https://github.com/justintylerm/duly/releases/latest)
