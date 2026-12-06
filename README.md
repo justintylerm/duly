@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Duly</h1>
 <p align="center">English dictation for your Mac. Press a shortcut, speak, and paste your words where you’re typing.</p>
-<p align="center"><strong><a href="https://github.com/justintylerm/duly-downloads/releases/latest">Download Duly for Mac</a></strong><br>
+<p align="center"><strong><a href="https://github.com/justintylerm/duly/releases/latest">Download Duly for Mac</a></strong><br>
 Apple silicon (M1 or later) · macOS 13 or later</p>
 
 ## Your first dictation
@@ -35,12 +35,12 @@ If you have an older ZIP installation, quit Duly and replace it once with the ap
 
 The installer includes Parakeet Unified EN 0.6B, licensed by NVIDIA Corporation under the NVIDIA Open Model License. Model attribution and the license are included in the app. [Model information](https://huggingface.co/nvidia/parakeet-unified-en-0.6b) · [Model license](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
 
-You can report a security issue privately through GitHub. [Report a vulnerability](https://github.com/justintylerm/duly-downloads/security/advisories/new)
+You can report a security issue privately through GitHub. [Report a vulnerability](https://github.com/justintylerm/duly/security/advisories/new)
 
 ## Download
 
-<p><a href="https://github.com/justintylerm/duly-downloads/releases/download/v1.5.0/Duly-1.5.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.5.0 for Mac"></a></p>
+<p><a href="https://github.com/justintylerm/duly/releases/download/v1.5.0/Duly-1.5.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.5.0 for Mac"></a></p>
 
 **Duly 1.5.0** · 503 MB · Apple silicon · macOS 13 or later
 
-[Latest release and installation notes](https://github.com/justintylerm/duly-downloads/releases/latest)
+[Latest release and installation notes](https://github.com/justintylerm/duly/releases/latest)
