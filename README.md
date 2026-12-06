@@ -9,8 +9,9 @@ Apple silicon (M1 or later) · macOS 13 or later</p>
 ## Your first dictation
 
 1. Open the downloaded **DMG**, drag **Duly** into **Applications**, eject the disk image, and open Duly from Applications.
-2. In Duly’s settings, allow **Microphone** to capture your voice and **Accessibility** to use the global shortcut and paste text.
-3. Click where you want to type. Press **backtick** (&#96;) to record, then press it again to paste the transcript. Press **Esc** during recording to discard the take.
+2. In Duly’s settings, click **Download** next to **Speech model** if prompted. The English model downloads once (501 MB) and stays on your Mac for future app updates.
+3. Allow **Microphone** to capture your voice and **Accessibility** to use the global shortcut and paste text.
+4. Click where you want to type. Press **backtick** (&#96;) to record, then press it again to paste the transcript. Press **Esc** during recording to discard the take.
 
 **First open.** This friends build is unnotarized, so macOS may ask for an extra confirmation. If you trust the download, follow Apple’s instructions for opening it. [Apple’s first-open guide](https://support.apple.com/en-us/102445)
 
@@ -18,7 +19,7 @@ Apple silicon (M1 or later) · macOS 13 or later</p>
 
 | Feature | How it works |
 | --- | --- |
-| Dictate offline | The installer includes NVIDIA’s English speech model. Your Mac processes the audio locally, even on the first launch. The finished transcript also stays on your clipboard. |
+| Dictate offline | After the one-time model download, your Mac can transcribe even while disconnected from the internet. The finished transcript also stays on your clipboard. |
 | Pick your shortcut | Click **Recording shortcut** in Settings and press a key or combination. |
 | Place the waveform | Click **Waveform position** to see nine guides on your display. Drag the waveform to a guide to save its position. Duly remembers a spot for each display. |
 | Pause media while you speak | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files, then resume playback when you finish. macOS may ask for Automation permission for each player. |
@@ -31,16 +32,18 @@ Apple silicon (M1 or later) · macOS 13 or later</p>
 
 Right-click the three bars in the menu bar and choose **Check for Updates…**. Enable **Automatically Check for Updates** if you want Duly to check in the background. Update checks connect to GitHub. Duly verifies the signed feed and update before installation and waits for active dictation to finish before restarting.
 
-If you have an older ZIP installation, quit Duly and replace it once with the app from the DMG. Future releases arrive through the app. macOS may ask you to approve Microphone or Accessibility again after an update.
+**Already on 1.5.0?** Use the in-app updater. Install 1.5.1 and let it reopen to save your existing model. Choose **Check for Updates…** again for 1.6.0. Replacing 1.5.0 yourself before this step can mean downloading the model again.
 
-The installer includes Parakeet Unified EN 0.6B, licensed by NVIDIA Corporation under the NVIDIA Open Model License. Model attribution and the license are included in the app. [Model information](https://huggingface.co/nvidia/parakeet-unified-en-0.6b) · [Model license](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
+If you have an older ZIP installation, quit Duly and replace it once with the app from the DMG. macOS may ask you to approve Microphone or Accessibility again after an update.
+
+Duly uses Parakeet Unified EN 0.6B, licensed by NVIDIA Corporation under the NVIDIA Open Model License. Duly verifies the model download and stores it in your user Library. The model uses about 663 MB on disk. Model attribution and the license are included in the app. [Model information](https://huggingface.co/nvidia/parakeet-unified-en-0.6b) · [Model license](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
 
 You can report a security issue privately through GitHub. [Report a vulnerability](https://github.com/justintylerm/duly/security/advisories/new)
 
 ## Download
 
-<p><a href="https://github.com/justintylerm/duly/releases/download/v1.5.0/Duly-1.5.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.5.0 for Mac"></a></p>
+<p><a href="https://github.com/justintylerm/duly/releases/download/v1.6.0/Duly-1.6.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.6.0 for Mac"></a></p>
 
-**Duly 1.5.0** · 503 MB · Apple silicon · macOS 13 or later
+**Duly 1.6.0** · 11.1 MB installer · 501 MB one-time model download · Apple silicon · macOS 13 or later
 
 [Latest release and installation notes](https://github.com/justintylerm/duly/releases/latest)
