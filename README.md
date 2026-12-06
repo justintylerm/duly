@@ -16,9 +16,9 @@
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.8.1/Duly-1.8.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.8.2/Duly-1.8.2.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.8.1** · 11.5 MB installer<br>
+**Duly 1.8.2** · 11.5 MB installer<br>
 NVIDIA Parakeet · ~487–501 MB<br>
 Apple silicon (M1 or later) · macOS 13+
 
@@ -37,9 +37,9 @@ Apple silicon (M1 or later) · macOS 13+
 
 | Feature | How it works |
 | --- | --- |
-| **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. |
+| **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. A recording stops at 10 minutes and its transcript goes to your clipboard. |
 | **Switch languages** | Open **Settings → Dictation language → Change**. If the new language uses a model you already have, you can switch immediately. |
-| **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. You can use a key, a key combination, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. |
+| **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. You can use a key, a key combination, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. Duly tells you when the key you picked will stop typing in other apps. |
 | **Move the waveform** | Drag it during recording, or click **Waveform position** in Settings to see all nine spots. Duly remembers your choice for each display. |
 | **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
 | **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
@@ -74,9 +74,9 @@ This friends build is unnotarized, so macOS may ask for confirmation on first op
 <details>
 <summary><strong>Update an existing installation</strong></summary>
 
-On 1.8.0 or 1.7.1, right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.8.1.
+Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.8.2.
 
-Starting with 1.8.1, Duly checks for updates when you launch the app or reopen Settings. If an update is available, choose **Install Update**. Select **Check Periodically While Duly Is Running** in the menu bar for additional checks between launches. Your shortcut and downloaded speech models carry over.
+With **Automatically Check for Updates** selected in the menu bar, Duly checks when you launch the app, when you reopen Settings, and periodically while it runs. If an update is available, choose **Install Update**. Deselect it to stop those checks. **Check for Updates…** still works. Your shortcut and downloaded speech models carry over.
 
 If you’re on **1.5.0**, install **1.5.1** first and let it reopen to save your English model. Then check again for the latest version. If you installed from an older ZIP, quit Duly and install the DMG once to get the in-app updater. macOS may ask you to approve permissions again.
 
