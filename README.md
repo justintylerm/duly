@@ -16,9 +16,9 @@
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.8.0/Duly-1.8.0.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.8.1/Duly-1.8.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.8.0** · 11.5 MB installer<br>
+**Duly 1.8.1** · 11.5 MB installer<br>
 NVIDIA Parakeet · ~487–501 MB<br>
 Apple silicon (M1 or later) · macOS 13+
 
@@ -74,7 +74,9 @@ This friends build is unnotarized, so macOS may ask for confirmation on first op
 <details>
 <summary><strong>Update an existing installation</strong></summary>
 
-Right-click the three bars in the menu bar and choose **Check for Updates…**. You can also enable **Automatically Check for Updates**. Duly checks GitHub for signed updates and waits for active dictation to finish before restarting.
+On 1.8.0 or 1.7.1, right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.8.1.
+
+Starting with 1.8.1, Duly checks for updates when you launch the app or reopen Settings. If an update is available, choose **Install Update**. Select **Check Periodically While Duly Is Running** in the menu bar for additional checks between launches. Your shortcut and downloaded speech models carry over.
 
 If you’re on **1.5.0**, install **1.5.1** first and let it reopen to save your English model. Then check again for the latest version. If you installed from an older ZIP, quit Duly and install the DMG once to get the in-app updater. macOS may ask you to approve permissions again.
 
