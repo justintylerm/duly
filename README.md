@@ -39,4 +39,8 @@ You can report a security issue privately through GitHub. [Report a vulnerabilit
 
 ## Download
 
-[**Get the latest Duly release for Mac**](https://github.com/justintylerm/duly-downloads/releases/latest) · [Version 1.5.0 installer (.dmg, 503 MB)](https://github.com/justintylerm/duly-downloads/releases/download/v1.5.0/Duly-1.5.0.dmg)
+<p><a href="https://github.com/justintylerm/duly-downloads/releases/download/v1.5.0/Duly-1.5.0.dmg"><img src="assets/download.png" width="224" height="46" alt="Download Duly 1.5.0 for Mac"></a></p>
+
+**Duly 1.5.0** · 503 MB · Apple silicon · macOS 13 or later
+
+[Latest release and installation notes](https://github.com/justintylerm/duly-downloads/releases/latest)
