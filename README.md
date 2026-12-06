@@ -39,14 +39,14 @@ Apple silicon (M1 or later) · macOS 13+
 | --- | --- |
 | **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. A recording stops at 10 minutes and its transcript goes to your clipboard. |
 | **Press or hold** | Choose during setup, or change it under **Recording method** in Settings. **Press to start and stop** records until you press the shortcut again. **Hold to talk** records while you hold the shortcut and pastes when you release it. Hold to talk needs a single key or combination. |
-| **Switch languages** | Open **Settings → Dictation language → Change**. If the new language uses a model you already have, you can switch immediately. |
+| **Switch languages** | Open **Settings** and click **Dictation language**. If the new language uses a model you already have, you can switch immediately. |
 | **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. You can use a key, a key combination, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. Duly tells you when the key you picked will stop typing in other apps. |
-| **Move the waveform** | Drag it during recording, or click **Waveform position** in Settings to see all nine spots. Duly remembers your choice for each display. |
+| **Move the waveform** | Drag it during recording, or click **Recording position** in Settings to see all nine spots. Duly remembers your choice for each display. |
 | **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
 | **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
 
 <p align="left">
-  <img src="assets/settings.png" width="376" alt="Duly Settings with the backtick recording shortcut, the recording method set to Press, the waveform set to Bottom Center, and permissions allowed."><br>
+  <img src="assets/settings.png" width="404" alt="Duly Settings with the backtick recording shortcut, the recording method set to Press, the recording position set to Bottom Center, English as the dictation language, and permissions allowed."><br>
   <em>Open Settings from Duly’s menu bar icon to change your shortcut, recording method, waveform position, or dictation language.</em>
 </p>
 
