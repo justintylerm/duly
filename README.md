@@ -16,9 +16,9 @@
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.9.1/Duly-1.9.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.9.2/Duly-1.9.2.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.9.1** · 11.5 MB installer<br>
+**Duly 1.9.2** · 11.3 MB installer<br>
 NVIDIA Parakeet · ~487–501 MB<br>
 Apple silicon (M1 or later) · macOS 13+
 
@@ -32,15 +32,6 @@ Apple silicon (M1 or later) · macOS 13+
   <br>
   <img src="assets/duly.gif" width="100%" alt="Duly’s waveform appears at the bottom of the screen as you speak. The dictated sentence appears in a note.">
 </p>
-
-## First time opening Duly
-
-Duly isn’t notarized by Apple, so the first time you open it your Mac shows a safety notice.
-
-1. Open **System Settings → Privacy & Security** and scroll down to **Security**.
-2. Click **Open Anyway** beside Duly and confirm.
-
-You only do this once. Updates install without it.
 
 ## What you can do
 
@@ -89,16 +80,16 @@ Duly uses NVIDIA’s Parakeet speech models. Choose your language on first open.
 3. Allow **Microphone** to record and **Accessibility** to use the global shortcut and paste text.
 4. When you see **You’re all set**, click **Start dictating**. Click in a text field, press your shortcut to record, then press it again to paste. If you chose **Hold to talk**, hold the shortcut while you speak and release it.
 
-macOS asks you to confirm the first time you open Duly. Follow [First time opening Duly](#first-time-opening-duly) above.
+Duly is signed and notarized by Apple, so it opens like any other downloaded app.
 
 </details>
 
 <details>
 <summary><strong>Update an existing installation</strong></summary>
 
-Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.9.1.
+Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.9.2.
 
-With **Automatically Check for Updates** selected in the menu bar, Duly checks when you launch the app, when you reopen Settings, and periodically while it runs. If an update is available, choose **Install Update**. Deselect it to stop those checks. **Check for Updates…** still works. Your shortcut and downloaded speech models carry over. After updating to 1.9.1, macOS asks for Microphone and Accessibility one more time. Later updates keep them.
+With **Automatically Check for Updates** selected in the menu bar, Duly checks when you launch the app, when you reopen Settings, and periodically while it runs. If an update is available, choose **Install Update**. Deselect it to stop those checks. **Check for Updates…** still works. Your shortcut and downloaded speech models carry over. After updating to 1.9.2 from an earlier version, macOS asks for Microphone and Accessibility one more time. Later updates keep them.
 
 If you’re on **1.5.0**, install **1.5.1** first and let it reopen to save your English model. Then check again for the latest version. If you installed from an older ZIP, quit Duly and install the DMG once to get the in-app updater. macOS may ask you to approve permissions again.
 
