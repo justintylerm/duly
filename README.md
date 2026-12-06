@@ -16,9 +16,9 @@
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.7.1/Duly-1.7.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.8.0/Duly-1.8.0.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.7.1** · 11.0 MB installer<br>
+**Duly 1.8.0** · 11.5 MB installer<br>
 NVIDIA Parakeet · ~487–501 MB<br>
 Apple silicon (M1 or later) · macOS 13+
 
@@ -37,9 +37,9 @@ Apple silicon (M1 or later) · macOS 13+
 
 | Feature | How it works |
 | --- | --- |
-| **Dictate and paste** | Press <kbd>&#96;</kbd> (backtick) to record. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. |
+| **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. |
 | **Switch languages** | Open **Settings → Dictation language → Change**. If the new language uses a model you already have, you can switch immediately. |
-| **Set a global shortcut** | Click **Recording shortcut** in Settings. Press a key combination, tap a modifier key once, or tap it twice. The shortcut works while you’re typing in another app. |
+| **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. You can use a key, a key combination, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. |
 | **Move the waveform** | Drag it during recording, or click **Waveform position** in Settings to see all nine spots. Duly remembers your choice for each display. |
 | **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
 | **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
@@ -63,9 +63,9 @@ Duly uses NVIDIA’s Parakeet speech models. Choose your language on first open.
 <summary><strong>Install Duly and make your first recording</strong></summary>
 
 1. Open the downloaded disk image, drag **Duly** to **Applications**, eject the disk image, then open Duly from Applications.
-2. Choose your language and click **Download model**. If you choose **Not now**, you can return to **Settings → Dictation language → Set Up**.
+2. Choose your dictation language and click **Download model**. While it downloads, record your shortcut and click the checkmark to save it.
 3. Allow **Microphone** to record and **Accessibility** to use the global shortcut and paste text.
-4. Click in a text field and press <kbd>&#96;</kbd> to start. Press it again to paste.
+4. When you see **You’re all set**, click **Start dictating**. Click in a text field, press your shortcut to record, then press it again to paste.
 
 This friends build is unnotarized, so macOS may ask for confirmation on first open. [Apple’s first-open guide ↗](https://support.apple.com/en-us/102445)
 
