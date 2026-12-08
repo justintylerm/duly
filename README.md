@@ -10,16 +10,16 @@
 **Write emails, messages, and notes with your voice.** Press your shortcut to record. Press it again and Duly pastes your words at the cursor. Or hold it while you speak and release to paste.
 
 - Your audio stays **on your Mac**, and dictation works offline.
-- Choose from up to **26 different languages**.
+- Choose from up to **30 languages**.
 - Set a **global shortcut** and keep Duly in your menu bar without a Dock icon.
 
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.9.4/Duly-1.9.4.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.10.0/Duly-1.10.0.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.9.4** · 11.5 MB installer<br>
-NVIDIA Parakeet · ~487–501 MB<br>
+**Duly 1.10.0** · 14.0 MB installer<br>
+Speech model · 335 MB to 1.40 GB<br>
 Apple silicon (M1 or later) · macOS 13+
 
 [Release notes and installation help](https://github.com/justintylerm/duly/releases/latest)
@@ -40,14 +40,15 @@ Apple silicon (M1 or later) · macOS 13+
 | **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. A recording stops at 10 minutes and its transcript goes to your clipboard. |
 | **Press or hold** | Choose during setup, or change it under **Recording method** in Settings. **Press to start and stop** records until you press the shortcut again. **Hold to talk** records while you hold the shortcut and pastes when you release it. Hold to talk needs a single key or combination. |
 | **Switch languages** | Open **Settings** and click **Dictation language**. If the new language uses a model you already have, you can switch immediately. |
-| **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. You can use a key, a key combination, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. Duly tells you when the key you picked will stop typing in other apps. |
+| **Choose a speech model** | Open **Speech model** in Settings to see the models available for your language and their download sizes. Installed models can be used again across app updates. |
+| **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. Use a key combination, a function key, backtick, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. |
 | **Move the waveform** | Drag it during recording, or click **Recording position** in Settings to see all nine spots. Duly remembers your choice for each display. |
-| **Pause media** | Duly can pause Apple Music, Spotify, Apple TV, and saved QuickTime files while you speak, then resume playback when you finish. |
+| **Pause media** | Open your player and choose **Allow** beside **Pause media** during setup or under **Settings → System → Permissions**. Duly pauses authorized players while you record and resumes them when you finish. |
 | **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
 
 <p align="left">
-  <img src="assets/settings.png" width="404" alt="Duly Settings with the backtick recording shortcut, the recording method set to Press, the recording position set to Bottom Center, English as the dictation language, and permissions allowed."><br>
-  <em>Open Settings from Duly’s menu bar icon to change your shortcut, recording method, waveform position, or dictation language.</em>
+  <img src="assets/settings.png" width="680" alt="Duly’s General settings for recording shortcuts, waveform position, dictation language, speech model, and permissions."><br>
+  <em>Open Settings from Duly’s menu bar icon to change your shortcut, recording method, waveform position, dictation language, or speech model.</em>
 </p>
 
 ## What Duly can access
@@ -57,37 +58,41 @@ Apple silicon (M1 or later) · macOS 13+
 | **Microphone** | Records your voice only while you dictate. Your Mac turns it into text. Audio is never saved to disk or sent anywhere. |
 | **Accessibility** | Watches for your recording shortcut and pastes the transcript at your cursor. Duly doesn’t record or store what you type. |
 | **Clipboard** | Writes the transcript so it can paste. Duly never reads what was on your clipboard. |
-| **Media players** | Pauses and resumes Apple Music, Spotify, Apple TV, and QuickTime Player. macOS asks before Duly controls each one. |
+| **Media players** | If you choose **Allow**, macOS asks for access to each open player. Duly can control Spotify, Music, TV, and saved QuickTime files. Choosing **Skip** lets you start dictating without a media permission prompt. |
 | **Internet** | Downloads the speech model once and checks GitHub for updates. Nothing you say or type leaves your Mac. |
 
 Duly has no accounts, analytics, or tracking.
 
 ## About the models
 
-Duly uses NVIDIA’s Parakeet speech models. Choose your language on first open. Duly shows the download size, verifies the model, and keeps it on your Mac for future app updates. Once it’s ready, you can dictate offline. [Learn more about Parakeet ↗](https://build.nvidia.com/nvidia/parakeet-tdt-0_6b/modelcard)
+Duly reads your Mac’s preferred language and suggests a compatible model on first open. English starts with Cohere Transcribe 2 Nano. The installer includes the app and speech runtimes. Duly downloads the model you choose separately, verifies it, and keeps it on your Mac across updates.
 
-| Language choice | One-time download |
+| Model | One-time download |
 | --- | ---: |
-| English | 501 MB |
-| Japanese | 489 MB |
-| Multiple languages · 25 European languages, including English | 487 MB |
+| Cohere Transcribe 2 Nano | 335 MB |
+| Cohere Transcribe 2 | 1.40 GB |
+| NVIDIA Parakeet, English | 501 MB |
+| NVIDIA Parakeet, Japanese | 489 MB |
+| NVIDIA Parakeet, multilingual | 487 MB |
+
+Model availability depends on the language selected in Settings. [Cohere Transcribe 2 Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) · [Cohere Transcribe 2](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) · [NVIDIA Parakeet](https://build.nvidia.com/nvidia/parakeet-tdt-0_6b/modelcard)
 
 <details>
 <summary><strong>Install Duly and make your first recording</strong></summary>
 
 1. Open the downloaded disk image, drag **Duly** to **Applications**, eject the disk image, then open Duly from Applications.
-2. Choose your dictation language and click **Download model**. While it downloads, record your shortcut and click the checkmark to save it. Then choose **Press to start and stop** or **Hold to talk**.
-3. Allow **Microphone** to record and **Accessibility** to use the global shortcut and paste text.
+2. Click **Download model**. While it downloads, record your shortcut and click the checkmark to confirm it. If your shortcut supports both modes, choose **Tap to talk** or **Hold to talk**.
+3. Allow **Microphone** for recording and **Accessibility** for shortcuts and pasting. For **Pause media**, choose **Allow** to approve your open player or **Skip** to set it up later.
 4. When you see **You’re all set**, click **Start dictating**. Click in a text field, press your shortcut to record, then press it again to paste. If you chose **Hold to talk**, hold the shortcut while you speak and release it.
 
-Duly is signed and notarized by Apple, so it opens like any other downloaded app.
+Duly is signed with a Developer ID certificate and notarized by Apple.
 
 </details>
 
 <details>
 <summary><strong>Update an existing installation</strong></summary>
 
-Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.9.4.
+Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.10.0.
 
 With **Automatically Check for Updates** selected in the menu bar, Duly checks when you launch the app, when you reopen Settings, and periodically while it runs. If an update is available, choose **Install Update**. Deselect it to stop those checks. **Check for Updates…** still works. Your shortcut and downloaded speech models carry over. After updating to 1.9.2 from an earlier version, macOS asks for Microphone and Accessibility one more time. Later updates keep them.
 
