@@ -16,9 +16,9 @@
 </td>
 <td width="44%" align="center" valign="middle">
 
-<a href="https://github.com/justintylerm/duly/releases/download/v1.10.0/Duly-1.10.0.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
+<a href="https://github.com/justintylerm/duly/releases/download/v1.10.1/Duly-1.10.1.dmg"><img src="assets/download.png" width="200" alt="Download Duly for Mac"></a>
 
-**Duly 1.10.0** · 14.0 MB installer<br>
+**Duly 1.10.1** · 14.0 MB installer<br>
 Speech model · 335 MB to 1.40 GB<br>
 Apple silicon (M1 or later) · macOS 13+
 
@@ -92,7 +92,7 @@ Duly is signed with a Developer ID certificate and notarized by Apple.
 <details>
 <summary><strong>Update an existing installation</strong></summary>
 
-Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.10.0.
+Right-click the three bars in the menu bar and choose **Check for Updates…** to get 1.10.1.
 
 With **Automatically Check for Updates** selected in the menu bar, Duly checks when you launch the app, when you reopen Settings, and periodically while it runs. If an update is available, choose **Install Update**. Deselect it to stop those checks. **Check for Updates…** still works. Your shortcut and downloaded speech models carry over. After updating to 1.9.2 from an earlier version, macOS asks for Microphone and Accessibility one more time. Later updates keep them.
 
