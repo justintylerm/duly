@@ -11,6 +11,7 @@
 
 - Your audio stays **on your Mac**, and dictation works offline.
 - Choose from up to **30 languages**.
+- Duly **cleans up your writing**, dropping “um”, “uh”, and repeated words.
 - Set a **global shortcut** and keep Duly in your menu bar without a Dock icon.
 
 </td>
@@ -39,6 +40,10 @@ Apple silicon (M1 or later) · macOS 13+
 | --- | --- |
 | **Dictate and paste** | Press your recording shortcut to start. Press it again to paste the transcript, or press <kbd>Esc</kbd> to discard the recording. The pasted text also stays on your clipboard. A recording stops at 10 minutes and its transcript goes to your clipboard. |
 | **Press or hold** | Choose during setup, or change it under **Recording method** in Settings. **Press to start and stop** records until you press the shortcut again. **Hold to talk** records while you hold the shortcut and pastes when you release it. Hold to talk needs a single key or combination. |
+| **Clean up writing** | On by default for English. Duly removes filler words such as “um” and “uh”, drops words you repeated and sentences you started over, and fixes the punctuation around them. It also writes out spoken times and email addresses, so “five thirty pm” becomes “5:30 PM”. Turn it off under **Settings → Writing**. |
+| **Teach Duly your words** | Open **Settings → Writing**. Under **Dictionary**, enter what Duly heard and what it should write instead, such as a name, a brand, or an uncommon word. Separate several mishearings of one word with commas. Under **Filler words**, add words or phrases to remove, or delete the ones you want to keep. |
+| **Speak right away with AirPods** | Bluetooth headsets take a second or two to switch on their microphone. Duly starts recording on your Mac’s mic and moves to the headset once it’s ready, so you can talk the moment you press your shortcut. To change this, click **Bluetooth mic** in Settings and choose **Auto**, **Mac mic**, or **Headphones**. |
+| **Keep your clipboard** | Turn on **Keep clipboard** in Settings. In native Mac apps such as Notes, Duly types the transcript at the cursor and leaves what you copied alone. Browsers and other apps that can’t take text directly still get a paste. |
 | **Switch languages** | Open **Settings** and click **Dictation language**. If the new language uses a model you already have, you can switch immediately. |
 | **Choose a speech model** | Open **Speech model** in Settings to see the models available for your language and their download sizes. Installed models can be used again across app updates. |
 | **Set a global shortcut** | Choose your shortcut during setup or change it under **Recording shortcut** in Settings. Use a key combination, a function key, backtick, or a double-tap of a modifier such as Option. The shortcut works while you’re typing in another app. |
@@ -47,8 +52,13 @@ Apple silicon (M1 or later) · macOS 13+
 | **Start at login** | Turn on **Start at Login** in Settings to launch Duly when you log in. Close Settings to keep Duly in your menu bar without a Dock icon. |
 
 <p align="left">
-  <img src="assets/settings.png" width="680" alt="Duly’s General settings for recording shortcuts, waveform position, dictation language, speech model, and permissions."><br>
-  <em>Open Settings from Duly’s menu bar icon to change your shortcut, recording method, waveform position, dictation language, or speech model.</em>
+  <img src="assets/settings.png" width="680" alt="Duly’s General settings for the recording shortcut, recording method, waveform position, Bluetooth mic, Keep clipboard, dictation language, speech model, and permissions."><br>
+  <em>Open Settings from Duly’s menu bar icon to change your shortcut, recording method, waveform position, Bluetooth mic, dictation language, or speech model.</em>
+</p>
+
+<p align="left">
+  <img src="assets/settings-writing.png" width="680" alt="Duly’s Writing settings with the Clean up writing switch, a Dictionary of words to replace, and a list of filler words to remove."><br>
+  <em>Under Writing, turn cleanup on or off, teach Duly names and uncommon words, and choose which filler words it removes.</em>
 </p>
 
 ## What Duly can access
